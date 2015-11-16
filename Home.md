@@ -9,3 +9,5 @@ Welcome to the proto1 wiki!
 * protofront - REST контроллеры и фронтэнд
 * tools - некоторые эксперименты
 * generator - эксперименты по генерации текстов отдельных элементов системы
+
+[Technology satck FAQ]
