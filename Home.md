@@ -10,4 +10,4 @@ Welcome to the proto1 wiki!
 * tools - некоторые эксперименты
 * generator - эксперименты по генерации текстов отдельных элементов системы
 
-[Technology satck FAQ]
+[Technology stack FAQ](Technology stack FAQ)
